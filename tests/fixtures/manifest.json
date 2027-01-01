@@ -1,0 +1,7 @@
+{
+  "r_version": "R version 4.6.0 (2026-04-24 ucrt)",
+  "cssem_version": "0.6.0",
+  "baseline_sha": "8e44457",
+  "seed_base": 20270101,
+  "fixtures": ["categorical_outcomes.json", "higher_order_gated.json", "interactions_eiv.json", "mixed_missing.json", "ordinal_basic.json", "splines_and_polr.json", "survey_weights.json"]
+}

@@ -1,0 +1,644 @@
+{
+  "data": {
+    "a1": [2, 3, 4, 4, 4, 2, 3, 4, 2, 4, 2, 2, 4, 3, 2, 2, 2, 3, 3, 2, 1, 3, 4, 3, 4, 1, 4, 3, 2, 3, null, 4, 3, 2, 4, 2, 2, 1, 1, 2, 2, 4, 1, 4, 3, 3, 2, 1, 3, 3, 4, 4, 1, null, 2, 1, 3, 3, null, 2, 3, 1, 3, 2, 2, 1, 2, 1, 2, 3, 4, 3, 3, null, 1, 4, 4, 4, 2, null, 4, 3, 2, 2, 3, 2, 3, 3, 2, 1, 4, 3, 2, 2, 2, 2, 3, 3, 4, 4, 4, 4, 4, 2, 4, 1, 3, 2, 2, 3, 3, null, 3, 3, 3, 4, 2, 3, 3, 2, 3, 4, 4, 2, 4, 3, 4, 4, 2, 3, null, 2, 3, 3, 2, 2, 2, 3, 4, 3, 4, 1, 4, null, null, 1, 1, null, 4, 3, 3, 1, 3, 1, 1, 1, 4, 2, 4, 4, 3, 4, 3, 1, 1, 2, 3, 2, 3, 3, 4, 4, 1, 3, 3, 1, 4, 1, 4, 3, 4, 1, 1, 2, 4, 4, 3, 4, 3, 2, 3, 4, 4, 3, 4, 1, 2, 3, 4, 2, 4, 3, 4, 2, 4, 2, 3, 1, 2, 2, 4, 3, 1, 4, 3, 3, 4, 1, 4, 4, 4, 1, 4, 1, 2, 1, 4, 4, 4, 4, 1, 4, 4, 3, 1, 2, 2, 2, 1, 3],
+    "a2": [3, 2, 4, 1, 4, 2, 4, 3, 2, 3, 1, null, 3, 3, 2, 3, 2, 3, 3, 1, 1, 4, 4, 4, 2, null, 4, 3, 2, 2, 2, 2, 4, 1, 3, 4, 2, 1, 2, 2, 2, 4, 2, 2, 2, 3, 3, 1, 3, 4, 4, 4, 2, 3, 2, 1, 3, 4, 1, 2, 4, 3, 4, 2, null, null, 3, 2, 4, 4, 2, 4, 3, 2, 2, 4, 4, 4, 2, 4, 3, 4, 2, 1, 3, 2, 2, 3, null, 2, 4, null, 4, 2, 2, 2, 2, null, 3, 4, 2, 2, 3, 2, 4, 2, 2, 3, 3, 4, 2, 1, 3, 2, 4, 4, 3, 2, 4, 2, 4, 2, 3, 3, 4, 4, null, 3, 1, 2, 2, 4, null, null, 3, 1, 1, 4, 4, 2, 3, 3, 4, 4, 3, 2, 3, 1, 4, 4, 1, 2, 2, 1, 1, 3, 4, 2, 4, 3, null, 1, 3, 1, 2, 3, 4, 2, 2, 4, 3, 4, 1, 1, 4, 1, 2, 2, 4, 2, 4, 1, 1, 3, 4, 4, 1, 4, 2, 3, 3, 4, 3, 3, 3, 2, 3, 4, 4, 4, 3, 2, 4, 4, 2, 2, 3, 1, 2, 2, 3, 2, 1, 4, 2, 3, 4, 1, 3, 4, 4, null, 4, 2, 2, 1, 2, 3, 4, 4, 1, 4, 3, 4, 3, 4, 2, 2, 3, 1],
+    "a3": [3, 3, 4, 4, 4, 3, 3, 4, 1, 2, 2, 1, 2, 3, 2, 2, 3, 2, 2, 1, 1, 4, 4, 3, 4, 3, 4, 3, 2, 3, 2, 4, 4, 2, null, 4, 2, 1, 2, null, 2, 4, 1, 2, 2, 3, 2, 1, 3, 1, 4, 4, 3, 4, null, 3, 2, 4, 1, 2, 3, 2, 2, 1, 2, 2, 3, 3, 4, 3, 4, 2, 3, 1, 2, 4, 4, 4, 2, 3, 3, 4, 4, null, 3, 3, 2, 3, 3, 3, 4, 2, 4, 2, 1, 2, null, 4, 4, 4, 2, 4, 3, 2, 4, 1, 2, 4, 3, 4, 4, 1, 1, 3, 3, 4, 3, 3, 4, 2, 1, 2, 4, 3, 4, 3, 3, 4, 1, 4, 4, 3, 4, 2, 3, 2, 3, 2, 4, 3, 3, 2, 4, 4, 1, 3, 2, 1, 4, 3, 1, 2, 2, 3, null, 2, null, 3, null, 3, 3, 2, 3, null, 3, 3, 4, 3, 1, 3, 4, 4, 1, 1, 2, 2, 4, 2, 4, 2, 4, 1, 2, 4, 4, 3, 2, 4, 2, 2, 3, 4, 2, 1, 4, 1, 2, 3, 4, 3, null, 2, 4, 2, 2, 2, 3, 2, 3, 3, 3, 1, 1, 3, 3, 4, 4, 2, 2, 4, 1, 1, 4, 2, 3, 1, 3, 4, 2, 3, 1, 4, 4, 4, 2, 3, 2, 2, 1, 1],
+    "a4": [3, 3, 4, 4, 4, 2, 4, 4, 1, 2, 1, 2, 3, 1, 1, 2, 3, 4, 3, 2, 1, 2, 4, 4, 4, 2, 4, 4, null, 2, 1, 3, 3, 1, 4, 3, 1, null, 4, 2, 2, 3, 2, 2, 3, 2, 2, 1, 3, 3, 3, 4, null, 4, 3, 2, 3, 4, 3, 1, 3, 3, 3, 2, 2, 1, 2, 4, 4, 4, 4, 4, 2, 1, 2, 4, 4, 4, 2, 4, 3, 4, 2, 3, 4, 3, 4, 4, 3, 2, 4, 3, 3, 2, 1, 2, 3, 3, 3, 3, 2, 4, 4, 3, 4, 3, 4, 2, 3, 3, 4, 1, 4, 3, 3, 4, 3, 2, 4, 1, 2, 3, 2, 3, null, 3, 4, 4, 2, 3, 3, 4, 4, 3, 2, 2, 4, 4, 4, 2, 3, 3, 3, 4, 2, null, 2, 1, 4, 4, 2, null, null, 1, 2, 1, 3, 3, 3, 2, 3, 2, 4, 1, 1, 2, 4, 3, 1, 3, 3, 4, 1, 1, 4, 1, 4, 3, 4, 2, 4, 1, 1, 3, 4, 4, 2, 4, 3, 3, 3, 3, 2, 1, 3, 1, 2, 4, 3, 4, 2, 2, 4, 2, 3, 1, 4, 1, 2, 2, 4, 2, 2, 4, 3, 3, 4, 2, 4, 4, 3, 1, 4, null, 2, 1, 2, 4, 4, 4, 1, 2, 4, 3, 2, 2, 2, 3, 2, 3],
+    "b1": [3, 1, 3, 4, 1, 1, 4, 3, 4, 4, 2, 3, null, 2, 1, 2, 1, 2, 4, 1, 1, 4, 4, 1, 2, 2, 3, 3, 4, 3, 1, 3, 2, 1, 2, 3, 2, 2, 3, 4, 2, 3, 4, 4, 4, 4, 1, 4, 4, 4, 1, 3, 2, 3, 3, 4, 1, 4, 3, 4, 4, 4, null, null, 1, 3, 3, 3, null, 3, 2, 2, 4, 1, null, 2, 2, 4, 2, 2, 3, 4, 4, 4, 1, 3, 2, 2, 2, 3, 3, 4, 2, 3, 3, 4, 4, 4, 3, 2, 4, 4, 1, 3, 4, 2, 2, 1, 4, 4, 4, 3, 1, 3, 4, 4, 3, 3, 3, 3, 1, 4, 4, 2, 4, 1, 3, 1, null, 4, 4, 4, 2, 2, 1, 4, 4, 3, 3, 2, 1, 3, 2, null, 3, 2, 4, 4, 3, 2, 1, 3, 4, 2, 4, 2, 1, 4, 4, 4, 4, 3, 4, 4, 4, 2, 4, 3, 4, 4, 1, 2, 2, 2, 1, 4, 3, 4, 2, 2, 4, 4, 3, 4, 3, 4, 3, 3, null, 3, 2, 1, 4, 3, 4, 4, 4, 2, 3, 3, 4, 4, 1, 2, 1, 2, 3, 4, 3, 4, 3, 1, 3, 3, 2, 3, 1, 2, 4, 2, 1, 4, 4, 3, 1, 1, 2, null, 3, 3, 2, 2, 4, 3, 3, null, 2, 2, null, 2],
+    "b2": [3, 3, 3, 4, 1, 2, 4, 3, 4, 4, 3, 2, 4, 4, 1, 3, 1, 1, 3, 2, 2, 4, 4, 1, null, 4, 3, 3, 3, 3, 3, 3, 3, 1, 3, 3, 2, 3, 3, 4, 1, 1, 4, 2, 4, 4, 1, null, 3, 4, 1, 4, 1, 2, 3, null, null, 4, 2, 2, 2, 4, 2, 4, 3, 3, 2, 3, 1, 4, 1, 3, 3, 4, 3, 2, 1, 2, 3, 3, null, 4, 4, 3, 1, 4, 2, 2, 2, 3, 4, 4, 3, 3, 2, 4, 4, 2, 4, null, 4, 4, 1, 3, 4, 4, 2, 1, 4, 4, 4, 2, 1, 3, 3, 3, 3, 4, 2, 2, 1, 2, 3, 2, 4, 1, 4, 1, 4, 3, 4, 2, 3, 4, 1, 2, 4, 3, 1, 3, 2, 4, 1, 2, 4, 1, 3, 4, 3, 2, 1, 4, 4, 2, 4, 2, 2, 4, 2, 4, 3, 2, 4, 2, 4, 1, 4, 2, 4, 3, 2, 4, 2, 3, 2, 3, 3, 4, 3, 4, 2, 4, 3, 4, 3, 4, 3, null, 4, 1, 2, 2, 4, 4, 4, 3, 4, 2, 3, 2, 4, 2, 2, 4, 2, 1, 4, 2, 3, 4, 4, 2, 2, 3, 4, 3, 4, 3, null, 2, 1, 4, 1, 3, 2, 2, 4, 1, 4, 2, 1, 1, null, 3, 4, 1, 3, 2, 3, 3],
+    "b3": [3, 3, 3, 4, 1, 1, 3, 3, null, 4, 3, 2, 3, 3, 2, 2, 3, 3, 4, 2, 1, 4, 4, 1, 4, 4, 2, 4, 4, 4, 4, 2, 4, 2, 2, 2, 1, 3, null, 3, 3, 2, 4, 3, 1, 4, 2, 3, 4, 4, 1, 3, 1, 3, 4, 3, 2, 4, 3, 2, 4, 4, null, 3, 2, 1, 3, 2, 2, 4, 2, 2, 2, 4, 2, 4, 2, 4, 2, 1, 4, 4, 4, 3, 1, 4, 1, 2, 3, 2, 4, 4, null, null, 3, 4, 4, 2, 2, 4, 3, 4, 2, 2, 4, 3, 2, 2, 3, 4, 3, 3, null, 3, 4, 2, 3, 2, 3, 2, 1, 4, 4, 2, 3, 1, 4, 1, 4, 4, 4, null, 3, null, 1, 4, 4, 4, 4, 4, 1, 3, 3, 2, 4, 2, 2, 4, 2, null, null, 4, 2, 4, 4, 1, 1, 4, 2, 4, 3, 2, 4, null, 4, 3, 4, 3, 4, 4, 2, 2, 2, 2, 1, null, null, 4, 2, 3, 3, 4, null, 3, 3, null, 2, 4, 3, 3, 1, null, 3, 4, 4, 4, 4, 3, 2, 3, null, 2, 2, null, 1, 1, 4, 3, 2, 3, 4, 1, 1, 3, 3, 4, 1, 4, 4, 3, 1, 4, 4, 3, 2, 2, 2, 2, 3, 3, 2, 3, 4, 2, 4, 2, 1, 1, 2, 4],
+    "b4": [null, 4, 4, 4, 1, 1, 1, 4, 4, 4, null, 2, 4, 3, 2, 2, 1, 2, 4, null, 1, 4, 4, 1, null, 4, 4, 4, 3, 4, 4, 3, null, 2, 2, 2, 1, 3, 2, 4, 2, 3, 4, 4, 3, 4, 1, 4, 4, 4, 1, null, 3, 3, 3, 4, 1, 4, 2, 2, 4, 3, 2, 4, 1, 3, 3, 3, 1, 4, 2, 3, null, 3, 1, 1, 2, 3, 3, 4, 3, 4, null, 3, 1, 1, null, 2, 3, 3, 3, 4, 2, 2, 2, 2, 4, 4, 4, 2, 4, 4, 2, 4, 4, 3, 2, 1, 4, 4, 3, 2, 1, 3, 1, 4, 2, 2, 2, 2, 1, 2, 4, 1, 3, 1, 4, 1, null, null, 4, 4, 4, 3, 1, 2, 4, 3, 3, 3, 1, 4, 4, 4, 3, 4, 2, 4, 4, 3, 1, 4, 4, 4, 4, 2, 2, 4, 4, 4, 3, 1, 4, 4, 4, 1, 3, 3, 4, 4, 1, 1, 3, 2, 2, 4, 2, 4, 2, 1, 1, 3, 3, 4, 4, 3, 4, null, 4, 2, 2, 2, 4, 4, 4, 3, 4, 2, 1, 2, 4, 2, 1, 4, 1, 2, 4, 4, 2, 4, 4, 1, 2, 3, 3, 4, null, 4, 4, 3, 1, 4, null, 3, 2, 1, 3, 1, 2, 3, 1, 4, 4, 3, 2, 2, 2, 1, 3, 4],
+    "bin_y": [0, 1, 1, 1, 0, 0, 1, 1, 0, 1, 0, 1, 0, 0, 1, 1, 0, 0, 1, 1, 0, 1, 1, 1, 1, 1, 1, 1, 0, 0, 0, 0, 1, 1, 0, 0, 0, 0, 0, 1, 0, 1, 1, 1, 0, 1, 0, 1, 1, 1, 0, 1, 1, 0, 0, 1, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 1, 1, 0, 1, 0, 1, 1, 0, 0, 1, 0, 1, 0, 1, 1, 1, 0, 0, 1, 0, 1, 0, 1, 1, 1, 1, 1, 1, 0, 0, 0, 1, 0, 1, 0, 1, 1, 0, 1, 0, 1, 1, 0, 1, 1, 1, 0, 1, 1, 1, 1, 0, 1, 0, 1, 1, 1, 1, 0, 0, 1, 0, 0, 1, 0, 1, 1, 1, 0, 0, 1, 1, 0, 1, 0, 1, 1, 1, 0, 0, 0, 0, 1, 1, 0, 0, 1, 0, 0, 0, 0, 1, 1, 0, 1, 0, 1, 1, 1, 0, 1, 0, 1, 1, 1, 1, 1, 0, 0, 1, 1, 0, 1, 1, 0, 0, 0, 1, 1, 1, 1, 1, 0, 0, 0, 0, 1, 1, 1, 0, 1, 0, 0, 0, 1, 0, 0, 0, 0, 0, 1, 0, 0, 1, 1, 0, 0, 1, 0, 1, 1, 0, 0, 0, 0, 0, 1, 0, 1, 0, 1, 1, 1, 1, 0, 1, 1, 1, 1, 1, 0, 0, 1, 0],
+    "ord_y": [1, 1, 3, 3, 4, 2, 3, 4, 4, 4, 1, 1, 3, 1, 1, 1, 2, 1, 2, 2, 1, 2, 4, 1, 3, 2, 2, 4, 4, 2, 1, 2, 1, 1, 4, 4, 3, 2, 1, 1, 1, 4, 4, 4, 2, 3, 3, 1, 4, 2, 3, 4, 1, 1, 4, 1, 4, 1, 2, 1, 4, 1, 2, 1, 1, 1, 3, 1, 1, 3, 2, 1, 1, 2, 1, 3, 4, 4, 3, 4, 2, 2, 1, 1, 1, 4, 1, 2, 4, 1, 4, 1, 1, 2, 1, 1, 3, 3, 4, 4, 4, 1, 2, 2, 4, 1, 3, 2, 2, 2, 2, 1, 3, 1, 1, 4, 3, 4, 4, 1, 3, 3, 4, 4, 3, 4, 2, 4, 1, 4, 2, 4, 3, 4, 1, 1, 4, 2, 3, 2, 3, 2, 3, 1, 1, 1, 1, 1, 4, 4, 1, 4, 3, 2, 1, 4, 3, 2, 1, 2, 4, 1, 3, 2, 1, 1, 4, 4, 1, 2, 4, 3, 2, 1, 2, 2, 4, 3, 4, 1, 4, 1, 1, 3, 4, 4, 3, 2, 3, 2, 4, 2, 4, 2, 4, 1, 1, 3, 1, 4, 4, 2, 2, 1, 2, 1, 3, 2, 4, 4, 4, 1, 3, 4, 1, 4, 3, 1, 4, 2, 1, 3, 3, 1, 1, 2, 1, 4, 4, 3, 2, 1, 4, 4, 1, 1, 1, 1, 4, 3]
+  },
+  "folds": [1, 2, 3, 1, 2, 3, 1, 2, 3, 1, 2, 3, 1, 2, 3, 1, 2, 3, 1, 2, 3, 1, 2, 3, 1, 2, 3, 1, 2, 3, 1, 2, 3, 1, 2, 3, 1, 2, 3, 1, 2, 3, 1, 2, 3, 1, 2, 3, 1, 2, 3, 1, 2, 3, 1, 2, 3, 1, 2, 3, 1, 2, 3, 1, 2, 3, 1, 2, 3, 1, 2, 3, 1, 2, 3, 1, 2, 3, 1, 2, 3, 1, 2, 3, 1, 2, 3, 1, 2, 3, 1, 2, 3, 1, 2, 3, 1, 2, 3, 1, 2, 3, 1, 2, 3, 1, 2, 3, 1, 2, 3, 1, 2, 3, 1, 2, 3, 1, 2, 3, 1, 2, 3, 1, 2, 3, 1, 2, 3, 1, 2, 3, 1, 2, 3, 1, 2, 3, 1, 2, 3, 1, 2, 3, 1, 2, 3, 1, 2, 3, 1, 2, 3, 1, 2, 3, 1, 2, 3, 1, 2, 3, 1, 2, 3, 1, 2, 3, 1, 2, 3, 1, 2, 3, 1, 2, 3, 1, 2, 3, 1, 2, 3, 1, 2, 3, 1, 2, 3, 1, 2, 3, 1, 2, 3, 1, 2, 3, 1, 2, 3, 1, 2, 3, 1, 2, 3, 1, 2, 3, 1, 2, 3, 1, 2, 3, 1, 2, 3, 1, 2, 3, 1, 2, 3, 1, 2, 3, 1, 2, 3, 1, 2, 3, 1, 2, 3, 1, 2, 3],
+  "fit": {
+    "scores": {
+      "A": [0.06090411742913, -0.01445721496785, 1.683948080699, 0.9159406045628, 1.705168010888, -0.5266515716675, 0.787897674942, 1.094087701355, -1.29963135547, -0.03771768612931, -1.374396334659, -0.9649432270974, 0.2727874965457, -0.2062822747278, -1.030892416345, -0.446634311756, -0.2268550351815, 0.2799692846102, 0.06624872195815, -1.334616715353, -2.156953781145, 0.4560063718014, 1.705168010888, 0.7530687539483, 1.002750710023, -0.6398084188833, 1.683948080699, 0.5319354751173, -0.7419030198968, -0.3111808107686, -1.039804937101, 0.4628665131099, 0.6360492849524, -1.270804594488, 0.8988999213767, 0.4472652442528, -0.9557091912041, -2.095922016312, -0.4365107728809, -0.6280224348828, -0.765942194461, 0.9680924068802, -1.179339751351, -0.4213709222986, -0.2218267334454, 0.00432695157545, -0.5105120546454, -2.156953781145, 0.2560100813577, 0.08142493356558, 0.9680924068802, 1.720893429284, -0.6586788011709, 0.9464981730937, -0.2726359753072, -1.022652477774, -0.004734692316345, 1.151667942211, -1.13511621993, -1.030892416345, 0.442405494885, -0.3755461267026, 0.1827364670794, -0.8909126258462, -0.7241019680165, -1.468830050322, -0.2186388360227, -0.1528770348193, 0.9525241109227, 0.787897674942, 0.9218874477586, 0.5553528434022, 0.00432695157545, -1.512995850712, -0.9419239543542, 1.720893429284, 1.705168010888, 1.683948080699, -0.6753458656285, 0.9475019356077, 0.3926306415729, 1.151667942211, -0.3792533332636, -0.5877513112456, 0.5319354751173, -0.2268550351815, 0.03712953742933, 0.5319354751173, -0.03526314289719, -0.7289099466455, 1.720893429284, -0.08345851972216, 0.4472652442528, -0.6753458656285, -1.368808162608, -0.7309334735085, 0.006647129793232, 0.5075323821666, 0.6397533955076, 1.056817284289, -0.4213709222986, 0.9501318346566, 0.8082890324796, -0.4902935814152, 1.683948080699, -0.8875565295558, -0.04641074680148, -0.1249083056815, 0.06090411742913, 0.7247502059051, 0.5631430397963, -2.026507750368, 0.09921091469394, -0.007674413087268, 0.442405494885, 1.705168010888, 0.002885839083142, -0.2299344852749, 1.163279965277, -1.030892416345, -0.2489324825813, -0.08925926391355, 0.389373037574, 0.06090411742913, 1.585173318853, 0.3865683190148, 0.9812854076844, 1.094087701355, -1.206183835923, 0.2635462601875, 0.1916706734064, 0.5724540565513, 0.9737835890463, -0.08345851972216, -0.294838710555, -0.9275969340078, -0.1873921563865, 0.5553528434022, 1.720893429284, -0.2951953086597, 0.3926306415729, -0.33445486131, 1.057468115568, 1.563116848217, -0.630372705313, -0.6586788011709, -0.7119838555379, -2.026507750368, 1.705168010888, 0.7530687539483, -0.9899500169275, -1.028712931645, -0.399143950331, -1.4463190673, -1.430140883217, -1.084629922524, 0.8799788497483, -0.2268550351815, 0.7691708731844, 0.2085531866024, 0.210232366626, -0.6381144544587, 0.5319354751173, -2.077596699942, -1.107449440566, -0.2186388360227, 1.163279965277, -0.2147225500764, -1.030059656982, 0.4442800089024, 0.6397533955076, 1.720893429284, -2.233766895387, -1.5072640148, 0.6033462560041, -1.706295198913, 0.9501318346566, -0.614174404914, 1.705168010888, -0.5340504513511, 1.720893429284, -2.233766895387, -1.667599221664, 0.2683175075718, 1.705168010888, 1.120124455245, -0.7158670118941, 1.705168010888, -0.2218267334454, -0.1529033008476, 0.2062460393318, 0.9680924068802, -0.03771768612931, -0.8421533599375, 0.6397533955076, -1.615369029726, -0.5105120546454, 0.7530687539483, 1.056817284289, 0.5907794859094, 0.08184574259067, -0.4623332469876, 1.705168010888, -0.3930338391445, 0.0237762475408, -1.053023122462, 0.4817100187511, -1.642737672753, -0.5169435456281, -0.5266515716675, 0.8082890324796, -0.8070473293994, -1.526733792659, 1.160711432853, -0.01445721496785, 0.3866199509087, 1.720893429284, -1.282411082042, 0.5608912215406, 1.720893429284, 0.3706241196681, -2.001255752116, 1.720893429284, -1.028712931645, -0.5266515716675, -2.14390507608, -0.1186511951915, 1.107796890637, 1.001304480263, 1.116406185082, -2.156953781145, 0.8420396901947, 1.094087701355, 0.6360492849524, -0.6691576327249, -0.04248008406893, -0.7309334735085, -0.3932660800418, -1.012421027152, -0.6287108488904],
+      "B": [0.1934234615404, -0.04406516637398, 0.1899056060612, 1.635144473591, -2.147159929296, -1.827431383198, 0.3606122613025, 0.3275595827735, 1.369425282821, 1.635144473591, -0.2650063290938, -0.5852379449979, 0.9585942575858, 0.01106506381642, -1.349114130541, -0.49766136051, -1.488118291272, -0.7384816079811, 1.051894141173, -1.160062977114, -1.827431383198, 1.635144473591, 1.546645200223, -2.235633278026, 0.04441912943582, 0.6379254979685, -0.03145283003613, 0.6344876548523, 0.549478163106, 0.5029843570244, 0.3097107204313, -0.06889192666216, 0.0209445749825, -1.215682172682, -0.5592195685433, -0.4201232921436, -1.205976382168, -0.1435306691748, -0.2083263674549, 1.122200436992, -0.7042888655833, -0.5189750712672, 1.635144473591, 0.5278001633639, 0.1285658884597, 1.635144473591, -1.674931981541, 0.6524426412983, 1.051894141173, 1.546645200223, -2.235633278026, 0.4877599624225, -0.8688692726379, -0.1503136616481, 0.316874289202, 0.8573003339242, -1.516862980227, 1.635144473591, -0.3016202442507, -0.414590269626, 0.8785068355772, 0.8259066985174, -0.7170712212132, 0.9585942575858, -1.17374692316, -0.3735537555153, -0.01757399687644, -0.06889192666216, -1.464925836133, 0.9696860624592, -0.8875865902716, -0.5068310760206, 0.314147803293, 0.09987393716229, -0.9241755582094, -0.6981049356386, -0.8875865902716, 0.4268609729386, -0.2316901378792, -0.2707307047766, 0.2820628774647, 1.635144473591, 1.456016290697, 0.2328480110412, -2.121739152753, 0.06391996641578, -1.145256887537, -0.6996541138637, -0.3136761282817, -0.2333156745887, 0.5524588490031, 1.546645200223, -0.5638431712518, -0.1325106588354, -0.3016202442507, 0.7486715379748, 1.635144473591, 0.3397997121076, 0.1741162005258, -0.3015809852991, 1.007649371775, 1.486318413974, -1.215682172682, 0.166737439651, 1.486318413974, 0.1385705165555, -0.7279884889352, -1.685193523407, 1.122200436992, 1.546645200223, 0.4462590637763, -0.2696748902036, -1.970046102985, -0.01455897181984, 0.2850393162289, 0.5284577084884, -0.1728284217606, -0.06409848771019, -0.3016202442507, -0.5852379449979, -2.121739152753, 0.150245106858, 0.9760561786997, -0.9742626459751, 0.5455942464858, -2.235633278026, 0.9696860624592, -2.147159929296, 1.195519443054, 0.901606491511, 1.546645200223, 0.6184674350514, 0.2041396029738, -0.01384964203925, -2.235633278026, 0.1280475400631, 1.546645200223, 0.2339621458911, 0.02367873419361, 0.01004759801402, -1.827431383198, 0.6879019599645, -0.2520030777178, -0.3581660850042, 0.5524588490031, -0.5099193332134, -0.2109279890783, 1.635144473591, 0.166737439651, -0.527215844199, -1.952487709064, 0.8415444317985, 0.621880537633, 0.1601194031974, 1.546645200223, -1.085644943103, -1.18580224642, 1.546645200223, 0.1043498003238, 1.635144473591, 0.3348081134303, -0.7857512095345, 1.635144473591, 0.6831016163037, 1.486318413974, -1.04136516098, 0.8259066985174, -0.1503136616481, 1.635144473591, 1.017785977141, -1.419194794833, -0.6380145161702, -0.4967792929649, -0.6962588350725, -1.18580224642, 0.8697894098931, -0.2083263674549, 1.635144473591, -0.5592195685433, -0.4640879043318, -0.2904367953353, 0.8259066985174, 0.004065550910531, 1.122200436992, 0.3275595827735, 0.6961299033404, 0.2635215182809, 0.4086139761516, 0.5779573282992, -0.4271480807114, -0.9005526371473, -1.159981637135, 1.122200436992, 0.8415444317985, 1.486318413974, 0.6058392777051, 1.546645200223, -0.5963775546981, -0.4578865024264, -0.3016202442507, 1.369425282821, -0.3016433146038, -1.365785214501, 0.2704527903115, -1.614644024944, -1.095964453977, 0.7801145812759, 0.5618702608977, -0.3045104103191, 0.806850939265, 0.9696860624592, -1.692292433263, -0.8035466499842, 0.1666207337027, 0.01106506381642, 0.5029843570244, -0.9810315676383, 0.3208200251667, 1.356556456297, -0.2598331587971, -2.147159929296, 1.486318413974, 0.5130608263948, 0.08043499673099, -1.142587000766, -1.30950530263, -0.1737196675634, -1.464925836133, 0.1403804868797, -0.06656761403768, -1.259602130047, -0.1917373750417, 1.41478569053, -0.2333156745887, 0.3419082404309, -0.9095334283133, -0.9189732698767, -1.205976382168, -0.1181643462107, 0.2653816004134],
+      "BinY": [0, 1, 1, 1, 0, 0, 1, 1, 0, 1, 0, 1, 0, 0, 1, 1, 0, 0, 1, 1, 0, 1, 1, 1, 1, 1, 1, 1, 0, 0, 0, 0, 1, 1, 0, 0, 0, 0, 0, 1, 0, 1, 1, 1, 0, 1, 0, 1, 1, 1, 0, 1, 1, 0, 0, 1, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 1, 1, 0, 1, 0, 1, 1, 0, 0, 1, 0, 1, 0, 1, 1, 1, 0, 0, 1, 0, 1, 0, 1, 1, 1, 1, 1, 1, 0, 0, 0, 1, 0, 1, 0, 1, 1, 0, 1, 0, 1, 1, 0, 1, 1, 1, 0, 1, 1, 1, 1, 0, 1, 0, 1, 1, 1, 1, 0, 0, 1, 0, 0, 1, 0, 1, 1, 1, 0, 0, 1, 1, 0, 1, 0, 1, 1, 1, 0, 0, 0, 0, 1, 1, 0, 0, 1, 0, 0, 0, 0, 1, 1, 0, 1, 0, 1, 1, 1, 0, 1, 0, 1, 1, 1, 1, 1, 0, 0, 1, 1, 0, 1, 1, 0, 0, 0, 1, 1, 1, 1, 1, 0, 0, 0, 0, 1, 1, 1, 0, 1, 0, 0, 0, 1, 0, 0, 0, 0, 0, 1, 0, 0, 1, 1, 0, 0, 1, 0, 1, 1, 0, 0, 0, 0, 0, 1, 0, 1, 0, 1, 1, 1, 1, 0, 1, 1, 1, 1, 1, 0, 0, 1, 0],
+      "OrdY": [1, 1, 3, 3, 4, 2, 3, 4, 4, 4, 1, 1, 3, 1, 1, 1, 2, 1, 2, 2, 1, 2, 4, 1, 3, 2, 2, 4, 4, 2, 1, 2, 1, 1, 4, 4, 3, 2, 1, 1, 1, 4, 4, 4, 2, 3, 3, 1, 4, 2, 3, 4, 1, 1, 4, 1, 4, 1, 2, 1, 4, 1, 2, 1, 1, 1, 3, 1, 1, 3, 2, 1, 1, 2, 1, 3, 4, 4, 3, 4, 2, 2, 1, 1, 1, 4, 1, 2, 4, 1, 4, 1, 1, 2, 1, 1, 3, 3, 4, 4, 4, 1, 2, 2, 4, 1, 3, 2, 2, 2, 2, 1, 3, 1, 1, 4, 3, 4, 4, 1, 3, 3, 4, 4, 3, 4, 2, 4, 1, 4, 2, 4, 3, 4, 1, 1, 4, 2, 3, 2, 3, 2, 3, 1, 1, 1, 1, 1, 4, 4, 1, 4, 3, 2, 1, 4, 3, 2, 1, 2, 4, 1, 3, 2, 1, 1, 4, 4, 1, 2, 4, 3, 2, 1, 2, 2, 4, 3, 4, 1, 4, 1, 1, 3, 4, 4, 3, 2, 3, 2, 4, 2, 4, 2, 4, 1, 1, 3, 1, 4, 4, 2, 2, 1, 2, 1, 3, 2, 4, 4, 4, 1, 3, 4, 1, 4, 3, 1, 4, 2, 1, 3, 3, 1, 1, 2, 1, 4, 4, 3, 2, 1, 4, 4, 1, 1, 1, 1, 4, 3]
+    },
+    "reliability": {
+      "A": 0.8261551580802,
+      "B": 0.819594316049,
+      "BinY": 1,
+      "OrdY": 1
+    },
+    "encoders": {
+      "A": {
+        "type": "marginal_graded_response",
+        "converged": true,
+        "iterations": 61,
+        "items": {
+          "a1": {
+            "type": "ordinal",
+            "a": 2.245316806706,
+            "tau": [-2.675165564713, -0.544678654143, 1.5350413174],
+            "k": 4
+          },
+          "a2": {
+            "type": "ordinal",
+            "a": 2.337932576494,
+            "tau": [-3.126478807521, -0.3389794388008, 1.517306108487],
+            "k": 4
+          },
+          "a3": {
+            "type": "ordinal",
+            "a": 2.245799460486,
+            "tau": [-2.96162661946, -0.5298447953783, 1.595770198786],
+            "k": 4
+          },
+          "a4": {
+            "type": "ordinal",
+            "a": 2.781981107586,
+            "tau": [-3.457828332465, -0.7094358219253, 1.707067983347],
+            "k": 4
+          }
+        },
+        "levels": {
+          "a1": [1, 2, 3, 4],
+          "a2": [1, 2, 3, 4],
+          "a3": [1, 2, 3, 4],
+          "a4": [1, 2, 3, 4]
+        }
+      },
+      "B": {
+        "type": "marginal_graded_response",
+        "converged": true,
+        "iterations": 44,
+        "items": {
+          "b1": {
+            "type": "ordinal",
+            "a": 2.796256415869,
+            "tau": [-3.289471074546, -0.8226507055745, 1.35817569088],
+            "k": 4
+          },
+          "b2": {
+            "type": "ordinal",
+            "a": 2.073063913015,
+            "tau": [-2.843434317883, -0.7456019325333, 1.151874021492],
+            "k": 4
+          },
+          "b3": {
+            "type": "ordinal",
+            "a": 2.213381057908,
+            "tau": [-3.193752535752, -0.6978529605853, 1.131485197108],
+            "k": 4
+          },
+          "b4": {
+            "type": "ordinal",
+            "a": 2.72311664061,
+            "tau": [-2.996801718046, -0.7750809453336, 0.9532430288356],
+            "k": 4
+          }
+        },
+        "levels": {
+          "b1": [1, 2, 3, 4],
+          "b2": [1, 2, 3, 4],
+          "b3": [1, 2, 3, 4],
+          "b4": [1, 2, 3, 4]
+        }
+      },
+      "BinY": {
+        "type": "manifest",
+        "indicator": "bin_y",
+        "key": 1,
+        "standardize": false,
+        "center": 0,
+        "scale": 1
+      },
+      "OrdY": {
+        "type": "manifest",
+        "indicator": "ord_y",
+        "key": 1,
+        "standardize": false,
+        "center": 0,
+        "scale": 1
+      }
+    },
+    "sample_accounting": {
+      "input_n": 240,
+      "retained_n": 240,
+      "excluded_n": {},
+      "partial_rows": {},
+      "prior_only_rows": {}
+    },
+    "measurement_engine": {
+      "A": {
+        "estimator": "marginal_graded_response",
+        "converged": true,
+        "iterations": 61,
+        "folds_converged": 3,
+        "folds": 3
+      },
+      "B": {
+        "estimator": "marginal_graded_response",
+        "converged": true,
+        "iterations": 44,
+        "folds_converged": 3,
+        "folds": 3
+      },
+      "BinY": {
+        "estimator": "manifest",
+        "converged": null,
+        "iterations": 0,
+        "folds_converged": null,
+        "folds": 3
+      },
+      "OrdY": {
+        "estimator": "manifest",
+        "converged": null,
+        "iterations": 0,
+        "folds_converged": null,
+        "folds": 3
+      }
+    }
+  },
+  "binary": {
+    "association": {
+      "effect_ledger": {
+        "outcome": ["BinY", "BinY", "BinY"],
+        "predictor": ["A", "B", "A:B"],
+        "shape": ["linear", "linear", "product"],
+        "theory_r_squared": [0.1576287830148, 0.1576287830148, 0.1576287830148],
+        "mean_mse_improvement": [0, 0, 0],
+        "mse_improvement_se": [null, null, null],
+        "selection_frequency": [1, 1, 1],
+        "nonlinearity_p": [null, null, null],
+        "edge_drop_mse_increase": [0.05345408989627, 0.03573515509203, 0.00591936282188],
+        "edge_drop_mse_se": [0.02335847214912, 0.01574186586364, 0.007706768975917],
+        "temporal_gap": [null, null, null],
+        "unrestricted_gap": [null, null, null],
+        "naive_estimate": [null, null, null],
+        "corrected_estimate": [null, null, null],
+        "predictor_reliability": [null, null, null],
+        "outcome_reliability": [null, null, null],
+        "latent_standardized_estimate": [null, null, null],
+        "latent_standardized_ci_low": [null, null, null],
+        "latent_standardized_ci_high": [null, null, null],
+        "corrected_ci_low": [null, null, null],
+        "corrected_ci_high": [null, null, null],
+        "corrected_se": [null, null, null],
+        "corrected_p": [null, null, null],
+        "eiv_applicable": [false, false, false],
+        "eiv_stable": [null, null, null],
+        "eiv_n": [240, 240, 240],
+        "eiv_rank": [null, null, null],
+        "eiv_condition_number": [null, null, null],
+        "eiv_corrected_condition_number": [null, null, null],
+        "eiv_singular": [null, null, null],
+        "correction_shrink": [null, null, null],
+        "correction_strength": [null, null, null],
+        "reliability_floor_applied": [null, null, null],
+        "eiv_diagnostic": ["Categorical structural outcomes do not support linear EIV correction.", "Categorical structural outcomes do not support linear EIV correction.", "Categorical structural outcomes do not support linear EIV correction."],
+        "population": ["all", "all", "all"],
+        "n_used": [240, 240, 240],
+        "status": ["associational", "associational", "associational"]
+      },
+      "parameter_table": {
+        "parameter_id": ["edge:BinY~A:naive", "edge:BinY~B:naive", "edge:BinY~A:B:naive"],
+        "construct": [null, null, null],
+        "parameter": [null, null, null],
+        "item": [null, null, null],
+        "outcome": ["BinY", "BinY", "BinY"],
+        "predictor": ["A", "B", "A:B"],
+        "component": ["structural_edge", "structural_edge", "structural_edge"],
+        "path": [null, null, null],
+        "shape": [null, null, null],
+        "status": ["available", "available", "available"],
+        "estimate": [0.7858626343372, 0.6261883369788, 0.3625324083612],
+        "naive_estimate": [0.7858626343372, 0.6261883369788, 0.3625324083612],
+        "corrected_estimate": [null, null, null],
+        "estimate_basis": ["maximum_likelihood", "maximum_likelihood", "maximum_likelihood"],
+        "basis": ["maximum_likelihood", "maximum_likelihood", "maximum_likelihood"],
+        "units": ["log-odds per predictor locked-score unit", "log-odds per predictor locked-score unit", "log-odds per product of constituent locked-score units"],
+        "se": [0.1586194760966, 0.1530185111612, 0.1697383903335],
+        "ci_low": [0.4749741739412, 0.3262775661349, 0.02985127651383],
+        "ci_high": [1.096751094733, 0.9260991078228, 0.6952135402086],
+        "p_value": [7.255781171899e-07, 4.27227768513e-05, 0.03269324305093],
+        "uncertainty_method": ["model-based Wald interval from the fitted likelihood", "model-based Wald interval from the fitted likelihood", "model-based Wald interval from the fitted likelihood"],
+        "n": [240, 240, 240],
+        "available": [true, true, true],
+        "availability_reason": ["Categorical EIV correction is unsupported; the maximum-likelihood coefficient is reported.", "Categorical EIV correction is unsupported; the maximum-likelihood coefficient is reported.", "Categorical EIV correction is unsupported; the maximum-likelihood coefficient is reported."],
+        "theory_r_squared": [0.1576287830148, 0.1576287830148, 0.1576287830148],
+        "mean_mse_improvement": [0, 0, 0],
+        "mse_improvement_se": [null, null, null],
+        "selection_frequency": [1, 1, 1],
+        "nonlinearity_p": [null, null, null],
+        "edge_drop_mse_increase": [0.05345408989627, 0.03573515509203, 0.00591936282188],
+        "edge_drop_mse_se": [0.02335847214912, 0.01574186586364, 0.007706768975917],
+        "temporal_gap": [null, null, null],
+        "unrestricted_gap": [null, null, null],
+        "predictor_reliability": [null, null, null],
+        "outcome_reliability": [null, null, null],
+        "latent_standardized_estimate": [null, null, null],
+        "latent_standardized_ci_low": [null, null, null],
+        "latent_standardized_ci_high": [null, null, null],
+        "corrected_ci_low": [null, null, null],
+        "corrected_ci_high": [null, null, null],
+        "corrected_se": [null, null, null],
+        "corrected_p": [null, null, null],
+        "eiv_applicable": [false, false, false],
+        "eiv_stable": [null, null, null],
+        "eiv_n": [240, 240, 240],
+        "eiv_rank": [null, null, null],
+        "eiv_condition_number": [null, null, null],
+        "eiv_corrected_condition_number": [null, null, null],
+        "eiv_singular": [null, null, null],
+        "correction_shrink": [null, null, null],
+        "correction_strength": [null, null, null],
+        "reliability_floor_applied": [null, null, null],
+        "eiv_diagnostic": ["Categorical structural outcomes do not support linear EIV correction.", "Categorical structural outcomes do not support linear EIV correction.", "Categorical structural outcomes do not support linear EIV correction."],
+        "population": ["all", "all", "all"],
+        "n_used": [240, 240, 240],
+        "naive_parameter_id": ["edge:BinY~A:naive", "edge:BinY~B:naive", "edge:BinY~A:B:naive"],
+        "corrected_parameter_id": ["edge:BinY~A:corrected", "edge:BinY~B:corrected", "edge:BinY~A:B:corrected"]
+      },
+      "corrected_effects": {
+        "outcome": [
+          "BinY",
+          "BinY",
+          "BinY"
+        ],
+        "predictor": [
+          "A",
+          "B",
+          "A:B"
+        ],
+        "naive_estimate": [
+          null,
+          null,
+          null
+        ],
+        "corrected_estimate": [
+          null,
+          null,
+          null
+        ],
+        "predictor_reliability": [
+          null,
+          null,
+          null
+        ],
+        "outcome_reliability": [
+          null,
+          null,
+          null
+        ],
+        "latent_standardized_estimate": [
+          null,
+          null,
+          null
+        ],
+        "latent_standardized_ci_low": [
+          null,
+          null,
+          null
+        ],
+        "latent_standardized_ci_high": [
+          null,
+          null,
+          null
+        ],
+        "corrected_ci_low": [
+          null,
+          null,
+          null
+        ],
+        "corrected_ci_high": [
+          null,
+          null,
+          null
+        ],
+        "corrected_se": [
+          null,
+          null,
+          null
+        ],
+        "corrected_p": [
+          null,
+          null,
+          null
+        ],
+        "eiv_applicable": [
+          false,
+          false,
+          false
+        ],
+        "eiv_stable": [
+          null,
+          null,
+          null
+        ],
+        "eiv_n": [
+          240,
+          240,
+          240
+        ],
+        "eiv_rank": [
+          null,
+          null,
+          null
+        ],
+        "eiv_condition_number": [
+          null,
+          null,
+          null
+        ],
+        "eiv_corrected_condition_number": [
+          null,
+          null,
+          null
+        ],
+        "eiv_singular": [
+          null,
+          null,
+          null
+        ],
+        "correction_shrink": [
+          null,
+          null,
+          null
+        ],
+        "correction_strength": [
+          null,
+          null,
+          null
+        ],
+        "reliability_floor_applied": [
+          null,
+          null,
+          null
+        ],
+        "eiv_diagnostic": [
+          "Categorical structural outcomes do not support linear EIV correction.",
+          "Categorical structural outcomes do not support linear EIV correction.",
+          "Categorical structural outcomes do not support linear EIV correction."
+        ],
+        "population": [
+          "all",
+          "all",
+          "all"
+        ],
+        "n_used": [
+          240,
+          240,
+          240
+        ]
+      },
+      "equation_population": {
+        "BinY": "all"
+      }
+    },
+    "contrast": {
+      "outcome": ["BinY", "BinY"],
+      "predictor": ["A", "A"],
+      "category": ["0", "1"],
+      "estimate": [0.3352708882516, 0.3352708882516],
+      "probability_contrast": [-0.3352708882516, 0.3352708882516],
+      "estimate_ci_low": [null, null],
+      "estimate_ci_high": [null, null],
+      "probability_contrast_ci_low": [null, null],
+      "probability_contrast_ci_high": [null, null],
+      "interval_method": ["not requested", "not requested"],
+      "interval_status": ["not_requested", "not_requested"],
+      "interval_reps": [0, 0],
+      "successful_replicates": [0, 0],
+      "level": [0.95, 0.95],
+      "low": [-1, -1],
+      "high": [1, 1],
+      "n": [240, 240]
+    }
+  },
+  "ordinal": {
+    "association": {
+      "effect_ledger": {
+        "outcome": ["OrdY", "OrdY"],
+        "predictor": ["A", "B"],
+        "shape": ["linear", "linear"],
+        "theory_r_squared": [0.1954703381702, 0.1954703381702],
+        "mean_mse_improvement": [0, 0],
+        "mse_improvement_se": [null, null],
+        "selection_frequency": [1, 1],
+        "nonlinearity_p": [null, null],
+        "edge_drop_mse_increase": [0.09366625347496, 0.004218519644246],
+        "edge_drop_mse_se": [0.02040257392005, 0.009082287739005],
+        "temporal_gap": [null, null],
+        "unrestricted_gap": [null, null],
+        "naive_estimate": [null, null],
+        "corrected_estimate": [null, null],
+        "predictor_reliability": [null, null],
+        "outcome_reliability": [null, null],
+        "latent_standardized_estimate": [null, null],
+        "latent_standardized_ci_low": [null, null],
+        "latent_standardized_ci_high": [null, null],
+        "corrected_ci_low": [null, null],
+        "corrected_ci_high": [null, null],
+        "corrected_se": [null, null],
+        "corrected_p": [null, null],
+        "eiv_applicable": [false, false],
+        "eiv_stable": [null, null],
+        "eiv_n": [240, 240],
+        "eiv_rank": [null, null],
+        "eiv_condition_number": [null, null],
+        "eiv_corrected_condition_number": [null, null],
+        "eiv_singular": [null, null],
+        "correction_shrink": [null, null],
+        "correction_strength": [null, null],
+        "reliability_floor_applied": [null, null],
+        "eiv_diagnostic": ["Categorical structural outcomes do not support linear EIV correction.", "Categorical structural outcomes do not support linear EIV correction."],
+        "population": ["all", "all"],
+        "n_used": [240, 240],
+        "status": ["associational", "associational"]
+      },
+      "parameter_table": {
+        "parameter_id": ["edge:OrdY~A:naive", "edge:OrdY~B:naive"],
+        "construct": [null, null],
+        "parameter": [null, null],
+        "item": [null, null],
+        "outcome": ["OrdY", "OrdY"],
+        "predictor": ["A", "B"],
+        "component": ["structural_edge", "structural_edge"],
+        "path": [null, null],
+        "shape": [null, null],
+        "status": ["available", "available"],
+        "estimate": [0.8419682603043, 0.2509672494909],
+        "naive_estimate": [0.8419682603043, 0.2509672494909],
+        "corrected_estimate": [null, null],
+        "estimate_basis": ["maximum_likelihood", "maximum_likelihood"],
+        "basis": ["maximum_likelihood", "maximum_likelihood"],
+        "units": ["cumulative log-odds per predictor locked-score unit", "cumulative log-odds per predictor locked-score unit"],
+        "se": [0.129939264104, 0.1209136859469],
+        "ci_low": [0.5872919824828, 0.01398077979696],
+        "ci_high": [1.096644538126, 0.4879537191849],
+        "p_value": [9.190136920791e-11, 0.03793187785716],
+        "uncertainty_method": ["model-based Wald interval from the fitted likelihood", "model-based Wald interval from the fitted likelihood"],
+        "n": [240, 240],
+        "available": [true, true],
+        "availability_reason": ["Categorical EIV correction is unsupported; the maximum-likelihood coefficient is reported.", "Categorical EIV correction is unsupported; the maximum-likelihood coefficient is reported."],
+        "theory_r_squared": [0.1954703381702, 0.1954703381702],
+        "mean_mse_improvement": [0, 0],
+        "mse_improvement_se": [null, null],
+        "selection_frequency": [1, 1],
+        "nonlinearity_p": [null, null],
+        "edge_drop_mse_increase": [0.09366625347496, 0.004218519644246],
+        "edge_drop_mse_se": [0.02040257392005, 0.009082287739005],
+        "temporal_gap": [null, null],
+        "unrestricted_gap": [null, null],
+        "predictor_reliability": [null, null],
+        "outcome_reliability": [null, null],
+        "latent_standardized_estimate": [null, null],
+        "latent_standardized_ci_low": [null, null],
+        "latent_standardized_ci_high": [null, null],
+        "corrected_ci_low": [null, null],
+        "corrected_ci_high": [null, null],
+        "corrected_se": [null, null],
+        "corrected_p": [null, null],
+        "eiv_applicable": [false, false],
+        "eiv_stable": [null, null],
+        "eiv_n": [240, 240],
+        "eiv_rank": [null, null],
+        "eiv_condition_number": [null, null],
+        "eiv_corrected_condition_number": [null, null],
+        "eiv_singular": [null, null],
+        "correction_shrink": [null, null],
+        "correction_strength": [null, null],
+        "reliability_floor_applied": [null, null],
+        "eiv_diagnostic": ["Categorical structural outcomes do not support linear EIV correction.", "Categorical structural outcomes do not support linear EIV correction."],
+        "population": ["all", "all"],
+        "n_used": [240, 240],
+        "naive_parameter_id": ["edge:OrdY~A:naive", "edge:OrdY~B:naive"],
+        "corrected_parameter_id": ["edge:OrdY~A:corrected", "edge:OrdY~B:corrected"]
+      },
+      "corrected_effects": {
+        "outcome": [
+          "OrdY",
+          "OrdY"
+        ],
+        "predictor": [
+          "A",
+          "B"
+        ],
+        "naive_estimate": [
+          null,
+          null
+        ],
+        "corrected_estimate": [
+          null,
+          null
+        ],
+        "predictor_reliability": [
+          null,
+          null
+        ],
+        "outcome_reliability": [
+          null,
+          null
+        ],
+        "latent_standardized_estimate": [
+          null,
+          null
+        ],
+        "latent_standardized_ci_low": [
+          null,
+          null
+        ],
+        "latent_standardized_ci_high": [
+          null,
+          null
+        ],
+        "corrected_ci_low": [
+          null,
+          null
+        ],
+        "corrected_ci_high": [
+          null,
+          null
+        ],
+        "corrected_se": [
+          null,
+          null
+        ],
+        "corrected_p": [
+          null,
+          null
+        ],
+        "eiv_applicable": [
+          false,
+          false
+        ],
+        "eiv_stable": [
+          null,
+          null
+        ],
+        "eiv_n": [
+          240,
+          240
+        ],
+        "eiv_rank": [
+          null,
+          null
+        ],
+        "eiv_condition_number": [
+          null,
+          null
+        ],
+        "eiv_corrected_condition_number": [
+          null,
+          null
+        ],
+        "eiv_singular": [
+          null,
+          null
+        ],
+        "correction_shrink": [
+          null,
+          null
+        ],
+        "correction_strength": [
+          null,
+          null
+        ],
+        "reliability_floor_applied": [
+          null,
+          null
+        ],
+        "eiv_diagnostic": [
+          "Categorical structural outcomes do not support linear EIV correction.",
+          "Categorical structural outcomes do not support linear EIV correction."
+        ],
+        "population": [
+          "all",
+          "all"
+        ],
+        "n_used": [
+          240,
+          240
+        ]
+      },
+      "equation_population": {
+        "OrdY": "all"
+      }
+    },
+    "contrast": {
+      "outcome": ["OrdY", "OrdY", "OrdY", "OrdY"],
+      "predictor": ["A", "A", "A", "A"],
+      "category": ["1", "2", "3", "4"],
+      "estimate": [1.041227651619, 1.041227651619, 1.041227651619, 1.041227651619],
+      "probability_contrast": [-0.3485088531229, -0.0389920716423, 0.08228305103442, 0.3052178737308],
+      "estimate_ci_low": [null, null, null, null],
+      "estimate_ci_high": [null, null, null, null],
+      "probability_contrast_ci_low": [null, null, null, null],
+      "probability_contrast_ci_high": [null, null, null, null],
+      "interval_method": ["not requested", "not requested", "not requested", "not requested"],
+      "interval_status": ["not_requested", "not_requested", "not_requested", "not_requested"],
+      "interval_reps": [0, 0, 0, 0],
+      "successful_replicates": [0, 0, 0, 0],
+      "level": [0.95, 0.95, 0.95, 0.95],
+      "low": [-1, -1, -1, -1],
+      "high": [1, 1, 1, 1],
+      "n": [240, 240, 240, 240]
+    }
+  }
+}
