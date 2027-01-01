@@ -15,6 +15,17 @@ from cssem.diagnostics import (  # noqa: E402
     residual_diagnostics,
     respondent_information,
 )
+from cssem.downstream import (  # noqa: E402
+    ConstraintSpec,
+    bootstrap_model,
+    compare_models,
+    cssem_constraint,
+    effect_card,
+    evidence_report,
+    predict_association,
+    route,
+    validate_outer,
+)
 from cssem.fit import (  # noqa: E402
     CssemNonconvergenceWarning,
     FitStatesResult,
@@ -44,6 +55,22 @@ from cssem.model import (  # noqa: E402
 from cssem.preflight import check_data, check_model  # noqa: E402
 from cssem.simulate import simulate_states  # noqa: E402
 from cssem.splits import MeasurementSplits, make_splits  # noqa: E402
+from cssem.structure import (  # noqa: E402
+    AssociationResult,
+    FittedShapeModel,
+    associate,
+    effect_ledger,
+    marginal_contrast,
+    parameter_table,
+)
+from cssem.structure_spec import (  # noqa: E402
+    StructuralOutcome,
+    StructureSpec,
+    binary_outcome,
+    ordinal_outcome,
+    specify_structure,
+    structural_outcome,
+)
 
 __all__ = [
     "__version__",
@@ -59,6 +86,13 @@ __all__ = [
     "gated",
     "higher_order",
     "specify_measurement",
+    # Structural specification
+    "StructuralOutcome",
+    "StructureSpec",
+    "structural_outcome",
+    "binary_outcome",
+    "ordinal_outcome",
+    "specify_structure",
     # Preflight & splits
     "check_model",
     "check_data",
@@ -70,6 +104,22 @@ __all__ = [
     "fit_states",
     "score_states",
     "construct_card",
+    # Structural estimation & reporting
+    "AssociationResult",
+    "FittedShapeModel",
+    "associate",
+    "effect_ledger",
+    "parameter_table",
+    "marginal_contrast",
+    "ConstraintSpec",
+    "cssem_constraint",
+    "predict_association",
+    "bootstrap_model",
+    "compare_models",
+    "validate_outer",
+    "effect_card",
+    "evidence_report",
+    "route",
     # Diagnostics & accounting
     "MeasurementAssessment",
     "measurement_assessment",
