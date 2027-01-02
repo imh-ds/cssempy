@@ -513,7 +513,14 @@ def associate(
         if c not in all_names:
             raise ValueError(f"Structural declarations must use locked construct names (unknown: '{c}').")
 
-    order = resolve_temporal_order(structure, all_names)
+    from cssem._higher_order import check_higher_order_structure, unused_higher_order_components
+    from cssem.gated import stop_gate_predictors
+
+    check_higher_order_structure(fit.model, structure)
+    stop_gate_predictors(fit.model, structure)
+    unused_comps = unused_higher_order_components(fit.model, structure)
+    order_universe = [n for n in all_names if n not in unused_comps]
+    order = resolve_temporal_order(structure, order_universe)
     rel_map: dict[str, float] = dict(fit.reliability)
     if reliability is not None:
         for k, v in reliability.items():

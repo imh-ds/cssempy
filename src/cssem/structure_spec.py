@@ -300,7 +300,7 @@ def resolve_temporal_order(
     """Validate and resolve a topological construct order matching the DAG."""
     node_set = set(universe)
     if structure.order is not None:
-        order = list(structure.order)
+        order = [n for n in structure.order if n in node_set]
         if set(order) != node_set:
             raise ValueError(
                 "Temporal shadows require an explicit order containing every locked construct "

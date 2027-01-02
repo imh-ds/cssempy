@@ -278,11 +278,6 @@ def fit_states(
     iterations = int(iterations)
     if not np.isfinite(tolerance) or tolerance <= 0:
         raise ValueError("tolerance must be a positive numeric scalar.")
-    if model.higher_order:
-        raise NotImplementedError(
-            "higher_order() fitting is scheduled for Phase 3 (CSPY-23)."
-        )
-
     if quadrature is None:
         quad_arr = np.linspace(-4.0, 4.0, 31)
     else:
@@ -292,7 +287,7 @@ def fit_states(
 
     input_data = data.copy().reset_index(drop=True)
     input_weights = resolve_design_weights(design, input_data)
-    if input_weights is not None and model.gated_names:
+    if input_weights is not None and (model.higher_order or model.gated_names):
         raise ValueError("Survey weights do not support higher_order() or gated() constructs yet.")
 
     work = input_data.copy()
@@ -396,8 +391,14 @@ def fit_states(
     fold_converged: dict[str, int | None] = {}
     metric_frames: list[pd.DataFrame] = []
 
+    # Higher-order blocks are fitted jointly below; skip their components here.
+    block_members = {
+        comp for spec_h in model.higher_order.values() for comp in spec_h.components
+    }
     jobs: list[tuple[Any, ...]] = []
     for cname, spec in model.constructs.items():
+        if cname in block_members:
+            continue
         fold_converged[cname] = None if spec.manifest else 0
         x_df = work.loc[:, list(spec.indicators)].reset_index(drop=True)
         if spec.manifest:
@@ -438,10 +439,136 @@ def fit_states(
         if not res["item_metrics"].empty:
             metric_frames.append(res["item_metrics"])
 
+    # Joint higher-order blocks (nested 1D quadrature + ECME loading step).
+    from cssem._higher_order import (
+        HIGHER_ORDER_GAMMA_BOUND,
+        HIGHER_ORDER_LOCAL_FIT_THRESHOLD,
+        block_component_view,
+        block_posterior,
+        compute_estimation_noise_share,
+        fit_block_encoder,
+        higher_order_local_fit,
+    )
+
+    block_encoders: dict[str, Any] = {}
+    block_diag_frames: list[pd.DataFrame] = []
+    block_local_frames: list[pd.DataFrame] = []
+    block_noise: dict[str, float] = {}
+
+    for h, spec_h in model.higher_order.items():
+        comps = spec_h.components
+        cat_levels_h = {
+            cn: [
+                prepare_item(work[ind], sc, key)[1]
+                for ind, sc, key in zip(
+                    model.constructs[cn].indicators,
+                    model.constructs[cn].scales,
+                    model.constructs[cn].keys,
+                    strict=True,
+                )
+            ]
+            for cn in comps
+        }
+        fold_converged[h] = 0
+        for cn in comps:
+            fold_converged[cn] = 0
+        items_only = np.full((n, len(comps)), np.nan, dtype=float)
+        every_fold = np.full((n, model.folds), np.nan, dtype=float)
+
+        for k in range(1, model.folds + 1):
+            tr_mask = fold != k
+            te_mask = fold == k
+            tr_df = work.loc[tr_mask].reset_index(drop=True)
+            te_df = work.loc[te_mask].reset_index(drop=True)
+            enc_b = fit_block_encoder(
+                tr_df, model, h, iterations=iterations, category_levels=cat_levels_h,
+                tolerance=tolerance, nodes=quad_arr,
+            )
+            if enc_b.converged:
+                fold_converged[h] = int(fold_converged[h] or 0) + 1
+                for cn in comps:
+                    fold_converged[cn] = int(fold_converged[cn] or 0) + 1
+            post_te = block_posterior(enc_b, te_df)
+            for j_c, cn in enumerate(comps):
+                c_idx = col_idx[cn]
+                mu_c, var_c = posterior_moments(post_te["components"][cn], enc_b.nodes)
+                locked[te_mask, c_idx] = mu_c
+                oof_variance[te_mask, c_idx] = var_c
+                if oof_posterior[cn] is None:
+                    oof_posterior[cn] = np.full((n, len(quad_arr)), np.nan, dtype=float)
+                oof_posterior[cn][te_mask, :] = post_te["components"][cn]  # type: ignore[index]
+                view = block_component_view(enc_b, j_c)
+                items_only[te_mask, j_c] = predict_encoder(view, te_df.loc[:, list(view.indicators)])
+
+            h_idx = col_idx[h]
+            mu_h, var_h = posterior_moments(post_te["eta"], enc_b.nodes)
+            locked[te_mask, h_idx] = mu_h
+            oof_variance[te_mask, h_idx] = var_h
+            if oof_posterior[h] is None:
+                oof_posterior[h] = np.full((n, len(quad_arr)), np.nan, dtype=float)
+            oof_posterior[h][te_mask, :] = post_te["eta"]  # type: ignore[index]
+
+            post_all = block_posterior(enc_b, work)
+            every_fold[:, k - 1] = post_all["eta"] @ enc_b.nodes
+
+        full_block = fit_block_encoder(
+            work, model, h, iterations=iterations, category_levels=cat_levels_h,
+            tolerance=tolerance, nodes=quad_arr,
+        )
+        block_encoders[h] = full_block
+        full_post = block_posterior(full_block, work)
+        for j_c, cn in enumerate(comps):
+            full_encoders[cn] = block_component_view(full_block, j_c)
+            full_sc = full_post["components"][cn] @ full_block.nodes
+            stability[cn] = abs(_safe_corr(locked[:, col_idx[cn]], full_sc))
+        full_sc_h = full_post["eta"] @ full_block.nodes
+        stability[h] = abs(_safe_corr(locked[:, col_idx[h]], full_sc_h))
+
+        noise_share = compute_estimation_noise_share(locked[:, col_idx[h]], every_fold, model.folds)
+        block_noise[h] = noise_share * float(np.nanvar(locked[:, col_idx[h]], ddof=1))
+
+        block_diag_frames.append(
+            pd.DataFrame(
+                {
+                    "higher_order": [h] * len(comps),
+                    "component": list(comps),
+                    "loading": full_block.gamma.tolist(),
+                    "equal_loadings": [full_block.equal_loadings] * len(comps),
+                    "boundary_loading": full_block.boundary_loading.tolist(),
+                    "items_only_correlation": [
+                        _safe_corr(locked[:, col_idx[cn]], items_only[:, j_c])
+                        for j_c, cn in enumerate(comps)
+                    ],
+                    "converged": [full_block.converged] * len(comps),
+                    "estimation_noise_share": [noise_share] * len(comps),
+                }
+            )
+        )
+        if np.any(full_block.boundary_loading):
+            warnings.warn(
+                f"Higher-order construct '{h}' loading reached bound {HIGHER_ORDER_GAMMA_BOUND:.2f}.",
+                UserWarning,
+                stacklevel=2,
+            )
+        lf = higher_order_local_fit(full_block, work)
+        block_local_frames.append(lf)
+        if bool(lf["flagged"].any()):
+            warnings.warn(
+                f"Higher-order construct '{h}' local fit residual exceeds {HIGHER_ORDER_LOCAL_FIT_THRESHOLD:.2f}.",
+                UserWarning,
+                stacklevel=2,
+            )
+
+    higher_order_diag_df = pd.concat(block_diag_frames, ignore_index=True) if block_diag_frames else None
+    higher_order_lf_df = pd.concat(block_local_frames, ignore_index=True) if block_local_frames else None
+
     unconverged = [
         cname
         for cname in construct_names
-        if (full_encoders[cname].converged is False)
+        if (
+            (cname in full_encoders and full_encoders[cname].converged is False)
+            or (cname in block_encoders and not block_encoders[cname].converged)
+        )
         or (fold_converged[cname] is not None and int(fold_converged[cname]) < model.folds)
     ]
     if unconverged:
@@ -463,9 +590,10 @@ def fit_states(
     reliability: dict[str, float] = {}
 
     for j, cname in enumerate(construct_names):
-        spec: ConstructSpec = model.constructs[cname]
+        is_ho = cname in model.higher_order
+        spec_opt: ConstructSpec | None = None if is_ho else model.constructs[cname]
         col = locked[:, j]
-        if spec.manifest and not spec.standardize:
+        if spec_opt is not None and spec_opt.manifest and not spec_opt.standardize:
             score_center[cname] = 0.0
             score_scale[cname] = 1.0
         elif weights is None:
@@ -477,8 +605,8 @@ def fit_states(
             score_center[cname] = wm if np.isfinite(wm) else 0.0
             score_scale[cname] = float(np.sqrt(wv)) if np.isfinite(wv) and wv > 0 else 1.0
 
-        if spec.manifest:
-            reliability[cname] = spec.reliability
+        if spec_opt is not None and spec_opt.manifest:
+            reliability[cname] = spec_opt.reliability
         else:
             var_col = oof_variance[:, j]
             if weights is None:
@@ -494,9 +622,17 @@ def fit_states(
                     if np.any(obs_e)
                     else float("nan")
                 )
-            reliability[cname] = (
+            rel_val = (
                 signal / (signal + err) if np.isfinite(signal) and np.isfinite(err) and signal > 0 else float("nan")
             )
+            if cname in block_noise and np.isfinite(signal) and signal > 0 and np.isfinite(rel_val):
+                share = block_noise[cname] / signal
+                rel_val = rel_val * max(0.0, 1.0 - share)
+                if np.isfinite(rel_val) and rel_val > 0:
+                    extra = signal / rel_val - signal - err
+                    if np.isfinite(extra) and extra > 0:
+                        oof_variance[:, j] = oof_variance[:, j] + extra
+            reliability[cname] = rel_val
 
     locked_std = np.empty_like(locked)
     post_sd = np.empty_like(oof_variance)
@@ -562,13 +698,23 @@ def fit_states(
 
     num_diag = measurement_numerical_diagnostics(full_encoders, model, n=n)
     engine_summary = {
-        cname: {
-            "estimator": full_encoders[cname].estimator,
-            "converged": full_encoders[cname].converged,
-            "iterations": full_encoders[cname].iterations,
-            "folds_converged": fold_converged[cname],
-            "folds": model.folds,
-        }
+        cname: (
+            {
+                "estimator": block_encoders[cname].estimator,
+                "converged": block_encoders[cname].converged,
+                "iterations": block_encoders[cname].iterations,
+                "folds_converged": fold_converged[cname],
+                "folds": model.folds,
+            }
+            if cname in block_encoders
+            else {
+                "estimator": full_encoders[cname].estimator,
+                "converged": full_encoders[cname].converged,
+                "iterations": full_encoders[cname].iterations,
+                "folds_converged": fold_converged[cname],
+                "folds": model.folds,
+            }
+        )
         for cname in construct_names
     }
     prov = make_provenance(
@@ -632,6 +778,9 @@ def fit_states(
             "retain_data": retain_data,
             "workers": workers,
         },
+        higher_order_encoders=block_encoders if block_encoders else None,
+        higher_order_diagnostics=higher_order_diag_df,
+        higher_order_local_fit=higher_order_lf_df,
     )
 
 
