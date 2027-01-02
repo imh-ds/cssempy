@@ -6,6 +6,15 @@ baseline v0.6.0 commit `8e44457`).
 
 __version__ = "0.0.1"
 
+from cssem.causal import (  # noqa: E402
+    CausalDesign,
+    CausalEdge,
+    CausalEffectResult,
+    causal_design,
+    causal_edge,
+    causal_effect,
+    causal_indirect_effect,
+)
 from cssem.diagnostics import (  # noqa: E402
     MeasurementAssessment,
     item_response_curve,
@@ -80,7 +89,15 @@ from cssem.structure_spec import (  # noqa: E402
     specify_structure,
     structural_outcome,
 )
+from cssem.study import (  # noqa: E402
+    StudySpec,
+    simulate_study,
+    study_spec,
+    summarize_study,
+    supported_envelope,
+)
 from cssem.unique_effects import unique_effects  # noqa: E402
+from cssem.visualization import plot, plot_data  # noqa: E402
 
 __all__ = [
     "__version__",
@@ -139,6 +156,22 @@ __all__ = [
     "conditional_indirect_effect",
     "group_comparison",
     "measurement_invariance",
+    # Causal (Phase 4)
+    "CausalEdge",
+    "CausalDesign",
+    "CausalEffectResult",
+    "causal_edge",
+    "causal_design",
+    "causal_effect",
+    "causal_indirect_effect",
+    # Visualization & study planning (Phase 4)
+    "plot_data",
+    "plot",
+    "StudySpec",
+    "study_spec",
+    "simulate_study",
+    "summarize_study",
+    "supported_envelope",
     # Diagnostics & accounting
     "MeasurementAssessment",
     "measurement_assessment",
