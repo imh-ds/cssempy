@@ -1,13 +1,10 @@
 """Phase 4 tests: causal design/estimands, visualization, and study planning."""
 
-import matplotlib
 import numpy as np
 import pandas as pd
 import pytest
 
 import cssem
-
-matplotlib.use("Agg")
 
 
 def _make_causal_assoc() -> cssem.AssociationResult:
@@ -142,19 +139,20 @@ def test_causal_refuses_gated_construct() -> None:
 
 
 def test_plot_data_and_matplotlib_renderers() -> None:
-    import matplotlib.pyplot as plt
-
     assoc = _make_causal_assoc()
     pd_fit = cssem.plot_data(assoc.fit)
     assert {"construct", "reliability", "stability"}.issubset(pd_fit.columns)
-    ax1 = cssem.plot(assoc.fit)
-    assert ax1 is not None
-
     pd_curve = cssem.plot_data(assoc, outcome="Y", predictor="X")
     assert len(pd_curve) == 50
+
+    matplotlib = pytest.importorskip("matplotlib")
+    matplotlib.use("Agg")
+    import matplotlib.pyplot as plt
+
+    ax1 = cssem.plot(assoc.fit)
+    assert ax1 is not None
     ax2 = cssem.plot(assoc, outcome="Y", predictor="X")
     assert ax2 is not None
-
     ind = cssem.indirect_effect(assoc, "X", "Y", reps=20, seed=1)
     ax3 = cssem.plot(ind)
     assert ax3 is not None
