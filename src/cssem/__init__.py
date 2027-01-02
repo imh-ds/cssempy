@@ -26,6 +26,15 @@ from cssem.downstream import (  # noqa: E402
     route,
     validate_outer,
 )
+from cssem.effects import (  # noqa: E402
+    IndirectEffectResult,
+    conditional_indirect_effect,
+    conditional_slopes,
+    group_comparison,
+    indirect_effect,
+    indirect_effect_ledger,
+    measurement_invariance,
+)
 from cssem.fit import (  # noqa: E402
     CssemNonconvergenceWarning,
     FitStatesResult,
@@ -71,6 +80,7 @@ from cssem.structure_spec import (  # noqa: E402
     specify_structure,
     structural_outcome,
 )
+from cssem.unique_effects import unique_effects  # noqa: E402
 
 __all__ = [
     "__version__",
@@ -120,6 +130,15 @@ __all__ = [
     "effect_card",
     "evidence_report",
     "route",
+    # Extensions (Phase 3)
+    "unique_effects",
+    "IndirectEffectResult",
+    "indirect_effect",
+    "indirect_effect_ledger",
+    "conditional_slopes",
+    "conditional_indirect_effect",
+    "group_comparison",
+    "measurement_invariance",
     # Diagnostics & accounting
     "MeasurementAssessment",
     "measurement_assessment",
