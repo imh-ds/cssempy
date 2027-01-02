@@ -2,7 +2,11 @@
 
 All notable changes to `cssem` (`cssempy`) are documented here.
 
-## 0.0.1 (Unreleased)
+## 0.0.1 (Unreleased — ready for v0.1.0 review)
 
-- Initial Python package scaffold (`src/cssem/` layout, `pyproject.toml`, CI workflow, GPL-3.0-or-later license, and `supported_envelope.csv` baseline artifact).
-- Target upstream R parity baseline: `imh-ds/cssem` v0.6.0 (`origin/main` commit `8e44457`).
+- **Phase 0:** Package scaffold (`src/cssem/`), `pyproject.toml`, CI workflow, GPL-3.0-or-later license, `docs/backend_differences.md`, `scripts/export_r_fixtures.R`, and 7 golden R fixtures exported from `imh-ds/cssem` v0.6.0 (`8e44457`, R 4.6.0).
+- **Phase 1:** Isolated RNG (`_rng.py`), `simulate_states()`, measurement & design specs (`model.py`, `design.py`), marginal-ML/EAP encoder with analytic ordinal gradients (`encoder.py`), preflight checks (`preflight.py`), sample accounting & provenance (`missing_data.py`), `make_splits()` (`splits.py`), `fit_states()` (incl. `workers` multiprocessing & `retain_data=False`), `score_states()`, `construct_card()`, and diagnostics (`diagnostics.py`).
+- **Phase 2:** String-formula `specify_structure()` & outcome families (`structure_spec.py`), monotone hinge/PGD & exact `splines::ns()` basis (`bases.py`), binomial/ordinal logit + Wald z p-values + clustered sandwich SEs (`categorical.py`), PR #16 coding-invariant EIV product covariance + BCa bootstrap (`eiv.py`), `associate()` with repeated CV selection, HC3 curvature test, available-case `prior_only`-aware missing policy, `within`/`between` levels, `marginal_contrast()`, `predict_association()`, `bootstrap_model()`, `validate_outer()`, `evidence_report()`, and `route()`.
+- **Phase 3:** Joint `higher_order()` nested 1D quadrature + ECME loading step (`_higher_order.py`), `gated()` skip-logic structural rules (`gated.py`), `unique_effects()` with LOO item residuals & component specific factors + wild-bootstrap omnibus (`unique_effects.py`), `indirect_effect()`, `conditional_slopes()`, `conditional_indirect_effect()`, `group_comparison()`, and descriptive `measurement_invariance()` (`effects.py`).
+- **Phase 4:** `causal_design()` DAG/backdoor audit, `causal_effect()` (`adjusted_eiv`, `adjusted_dml` with PR #18 5-fold splits, `adjusted_ame` with Riesz diagnostic), `causal_indirect_effect()` (`causal.py`), zero-matplotlib `plot_data()` + optional `cssem[plot]` renderers (`visualization.py`), `study_spec()`, `simulate_study()`, `summarize_study()`, and `supported_envelope()` (`study.py`).
+- **Phase 5:** Parity benchmark report (`docs/parity_benchmark.md`), tutorial (`docs/tutorial.md`), `examples/quickstart.py`, CI fix for core-only matrix (`pytest.importorskip("matplotlib")`), and Python 3.11–3.14 CI matrix verification.
